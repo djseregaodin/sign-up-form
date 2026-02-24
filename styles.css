@@ -1,0 +1,13 @@
+@font-face {
+    font-family: norse-bold;
+    src: url(fonts/Norse-Bold.otf);
+}
+
+@font-face {
+    font-family: roboto;
+    src: url(fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+:root {
+    font-family: roboto;
+}
